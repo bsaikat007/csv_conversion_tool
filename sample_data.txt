@@ -1,0 +1,3 @@
+id	username	email	phone	is_active	signup_date
+4	alice_w	alice@example.com	555-0201	true	2023-04-01
+5	charlie_b	charlie@example.com	555-0202	false	2023-04-05

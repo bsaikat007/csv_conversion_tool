@@ -1,0 +1,4 @@
+id,username,email,phone,is_active,signup_date
+1,john_doe,john@example.com,555-0101,true,2023-01-15
+2,jane_smith,jane@example.com,555-0102,true,2023-02-20
+3,bob_jones,bob@example.com,555-0103,false,2023-03-10
